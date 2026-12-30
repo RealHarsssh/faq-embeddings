@@ -1,0 +1,14 @@
+[
+ {"id": 1, "question": "How do I reset my password?", "answer": "Click 'Forgot password' on the login page and follow the emailed link."},
+ {"id": 2, "question": "Can I change the email on my account?", "answer": "Go to Settings > Profile and edit your email address."},
+ {"id": 3, "question": "How do I delete my account?", "answer": "Go to Settings > Privacy and choose Delete account."},
+ {"id": 4, "question": "Why was I charged twice?", "answer": "Duplicate charges are usually temporary holds that drop off in a few days."},
+ {"id": 5, "question": "How do I get a refund?", "answer": "Request a refund from your order page within 30 days."},
+ {"id": 6, "question": "What payment methods do you accept?", "answer": "We accept cards, UPI and net banking."},
+ {"id": 7, "question": "Where is my order?", "answer": "Use the tracking link in your dispatch email."},
+ {"id": 8, "question": "How long does delivery take?", "answer": "Standard delivery takes 3 to 5 business days."},
+ {"id": 9, "question": "Can I change my shipping address?", "answer": "Yes, until the order is dispatched."},
+ {"id": 10, "question": "The app keeps crashing. What should I do?", "answer": "Update the app, restart your phone, then reinstall if needed."},
+ {"id": 11, "question": "Why is the website loading slowly?", "answer": "Clear your browser cache or try another browser."},
+ {"id": 12, "question": "I am not receiving notifications.", "answer": "Check notification permissions in your phone and app settings."}
+]
